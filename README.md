@@ -7,7 +7,7 @@ A minor project that builds a **two-node high-availability failover cluster** on
 **Supervisor:** Rajan Dhital
 **Date:** July 2024
 
-> Full report: [`docs/Minorproject_sujal.docx`](docs/Minorproject_sujal.docx)
+> Full report: [`docs/SAN-Network-Cluster-Setup.docx`](docs/SAN-Network-Cluster-Setup.docx)
 
 ---
 
@@ -85,7 +85,7 @@ A hybrid design: physical servers with virtualized (iSCSI) storage, balancing th
 .
 ├── README.md
 ├── docs/
-│   └── Minorproject_sujal.docx   # Full project report
+│   └── SAN-Network-Cluster-Setup.docx   # Full project report
 └── screenshots/                  # Setup screenshots, numbered by step
 ```
 
